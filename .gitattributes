@@ -1,0 +1,6 @@
+# The released checksums cover exact bytes, including original upstream newlines.
+* -text
+*.png binary
+*.pdf binary
+*.bin binary
+*.hex binary
