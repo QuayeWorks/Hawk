@@ -1,0 +1,43 @@
+# Reproducible builds
+**/build/
+**/target/
+**/node_modules/
+**/dist/
+__pycache__/
+*.o
+*.d
+*.elf
+*.map
+*.pyc
+*.log
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.bak
+*.tmp
+*.private
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Local engineering artifacts and hardware records
+**/QW-Hawk-backups/
+**/backups/
+*.ini.local
+*.epro2
+*.step
+*.stp
+*.mbtiles
+*.pmtiles
+*.exe
+*.msi
+*.zip
+*.7z
+*.apk
+*.bin
+*.hex
+!/firmware/QW-Hawk-GD32F103CBT6.bin
+# Source code and documentation are tracked. Keep locally built H7 binaries private until reviewed.
